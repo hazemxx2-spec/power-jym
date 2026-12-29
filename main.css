@@ -1,0 +1,207 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+/* Navigation */
+
+header {
+    background-color: #151515;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+}
+
+.logo span,
+h1 span,
+h2 span {
+    color: #ff3030;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: #ff3030;
+}
+
+/* Buttons */
+
+.btn {
+    background-color: #ff3030;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    color: #ff3030;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+    linear-gradient(90deg, #111 30%, transparent),
+    url("./gym.png") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* About */
+
+.about {
+    text-align: center;
+    padding: 70px 10%;
+}
+
+.about h2,
+.services h2,
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #bbb;
+    line-height: 1.8;
+}
+
+/* Services */
+
+.services {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #191919;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    flex: 1;
+    background-color: #252525;
+    border-bottom: 4px solid #ff3030;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card h3 {
+    margin: 20px 0 10px;
+}
+
+.card p {
+    padding: 0 15px 20px;
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Contact */
+
+.contact {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contact p {
+    color: #bbb;
+    margin-bottom: 25px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 25px;
+    color: #999;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
